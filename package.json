@@ -1,0 +1,9 @@
+{
+  "name": "london-spark-clean",
+  "version": "1.0.0",
+  "description": "Launch-ready cleaning marketplace MVP for London",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

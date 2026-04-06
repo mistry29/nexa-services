@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>London Spark Clean | Book trusted cleaners across East & Central London</title>
+  <meta name="description" content="Book trusted cleaners online for homes, Airbnbs and offices. Same-week slots, instant quotes and cleaner operations portal included." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div>
+        <div class="brand">London Spark Clean</div>
+        <div class="tag">Fast, trusted cleaning for homes, Airbnbs and small businesses</div>
+      </div>
+      <nav class="nav-actions">
+        <a href="#services">Services</a>
+        <a href="#areas">Areas</a>
+        <a href="#book" class="btn btn-primary">Book now</a>
+        <a href="/portal.html" class="btn btn-outline">Cleaner / Admin portal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow">Launch this week</span>
+        <h1>Cleaning marketplace website ready for customers and staff.</h1>
+        <p>Customers can book online with timeslots and instant quotes. Cleaners can apply, get approved, log in and accept jobs from the operations portal.</p>
+        <div class="hero-points">
+          <span>Instant quote</span>
+          <span>Cleaner applications</span>
+          <span>Approval workflow</span>
+          <span>Admin dashboard</span>
+        </div>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#book">Book a clean</a>
+          <a class="btn btn-secondary" href="/portal.html">Open portal</a>
+        </div>
+      </div>
+      <div class="hero-card card">
+        <div class="hero-card-title">Popular this week</div>
+        <div class="price-list">
+          <div><span>Standard clean</span><strong>From £48</strong></div>
+          <div><span>Deep clean</span><strong>From £64</strong></div>
+          <div><span>Airbnb turnover</span><strong>From £58</strong></div>
+          <div><span>End of tenancy</span><strong>From £76</strong></div>
+        </div>
+        <p class="small">Best suited to East and Central London launch zones, with room to expand borough by borough.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Services</span>
+          <h2>Start with the highest-demand categories</h2>
+        </div>
+        <div class="grid-4">
+          <div class="feature-card"><h3>Standard</h3><p>Weekly or fortnightly domestic cleaning for flats and houses.</p></div>
+          <div class="feature-card"><h3>Deep</h3><p>For resets, seasonal cleans and homes that need extra detail.</p></div>
+          <div class="feature-card"><h3>Airbnb</h3><p>Turnovers, linen changeovers and guest-ready resets.</p></div>
+          <div class="feature-card"><h3>Office</h3><p>Small offices, studios and retail spaces needing reliable slots.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas" class="section container">
+      <div class="section-heading">
+        <span class="eyebrow">Coverage</span>
+        <h2>Suggested launch areas</h2>
+        <p>Focused enough for strong operations, broad enough to build density quickly.</p>
+      </div>
+      <div id="serviceAreas" class="pill-grid"></div>
+    </section>
+
+    <section id="book" class="section container">
+      <div class="section-heading">
+        <span class="eyebrow">Customer booking</span>
+        <h2>Book online in under 2 minutes</h2>
+      </div>
+      <form id="bookingForm" class="booking-form card">
+        <div class="grid-2">
+          <label>
+            Full name
+            <input type="text" name="customerName" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="customerEmail" required />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="customerPhone" required />
+          </label>
+          <label>
+            Service type
+            <select name="serviceType" required>
+              <option value="standard">Standard clean</option>
+              <option value="deep">Deep clean</option>
+              <option value="end_of_tenancy">End of tenancy</option>
+              <option value="airbnb_turnover">Airbnb turnover</option>
+              <option value="office">Office clean</option>
+            </select>
+          </label>
+          <label>
+            Property type
+            <select name="propertyType" required>
+              <option value="flat">Flat / apartment</option>
+              <option value="house">House</option>
+              <option value="airbnb">Airbnb / short-let</option>
+              <option value="office">Office / commercial</option>
+            </select>
+          </label>
+          <label>
+            Area
+            <select name="areaName" id="areaName" required></select>
+          </label>
+          <label>
+            Address line 1
+            <input type="text" name="addressLine1" required />
+          </label>
+          <label>
+            Postcode
+            <input type="text" name="postcode" required />
+          </label>
+          <label>
+            Booking date
+            <input type="date" name="bookingDate" id="bookingDate" required />
+          </label>
+          <label>
+            Timeslot
+            <select name="timeslot" required>
+              <option value="08:00 - 11:00">08:00 - 11:00</option>
+              <option value="10:00 - 13:00">10:00 - 13:00</option>
+              <option value="12:00 - 15:00">12:00 - 15:00</option>
+              <option value="14:00 - 17:00">14:00 - 17:00</option>
+              <option value="16:00 - 19:00">16:00 - 19:00</option>
+            </select>
+          </label>
+          <label>
+            Duration
+            <select name="durationHours" required>
+              <option value="2">2 hours</option>
+              <option value="3" selected>3 hours</option>
+              <option value="4">4 hours</option>
+              <option value="5">5 hours</option>
+            </select>
+          </label>
+          <label>
+            Bedrooms
+            <select name="bedrooms">
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5+</option>
+            </select>
+          </label>
+          <label>
+            Bathrooms
+            <select name="bathrooms">
+              <option value="1" selected>1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4+</option>
+            </select>
+          </label>
+        </div>
+
+        <div>
+          <div class="label-title">Add-ons</div>
+          <div class="checkbox-grid">
+            <label><input type="checkbox" name="addOns" value="inside_fridge" /> Inside fridge</label>
+            <label><input type="checkbox" name="addOns" value="inside_oven" /> Inside oven</label>
+            <label><input type="checkbox" name="addOns" value="ironing" /> Ironing</label>
+            <label><input type="checkbox" name="addOns" value="laundry_changeover" /> Laundry changeover</label>
+            <label><input type="checkbox" name="addOns" value="eco_products" /> Eco products</label>
+          </div>
+        </div>
+
+        <label>
+          Notes
+          <textarea name="notes" rows="4" placeholder="Access details, pets, parking, key safe code or any special requirements"></textarea>
+        </label>
+
+        <div class="form-footer">
+          <div>
+            <div class="quote-label">Estimated total</div>
+            <div id="quoteTotal" class="quote-total">£80</div>
+            <div class="small">No card flow wired in yet. This version is launch-ready for enquiry + operations booking.</div>
+          </div>
+          <button type="submit" class="btn btn-primary">Confirm booking</button>
+        </div>
+        <p id="bookingMessage" class="message"></p>
+      </form>
+    </section>
+
+    <section class="section alt">
+      <div class="container faq-grid">
+        <div>
+          <span class="eyebrow">Cleaner network</span>
+          <h2>Built for real operations, not just a brochure</h2>
+          <p>Cleaner sign-ups come in as pending, admin reviews them in the portal, and only approved cleaners can log in and accept jobs.</p>
+        </div>
+        <div class="card small-card">
+          <strong>Next live upgrades</strong>
+          <ul>
+            <li>Stripe payment links</li>
+            <li>Email + SMS notifications</li>
+            <li>ID / right-to-work upload flow</li>
+            <li>Cleaner payout tracking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div>
+        <strong>London Spark Clean</strong>
+        <p>Launch-focused MVP for East and Central London.</p>
+      </div>
+      <a class="btn btn-outline" href="/portal.html">Operations portal</a>
+    </div>
+  </footer>
+
+  <script src="/main.js"></script>
+</body>
+</html>

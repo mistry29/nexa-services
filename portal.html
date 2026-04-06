@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>London Spark Clean Portal</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header slim">
+    <div class="container nav">
+      <div>
+        <div class="brand">London Spark Clean Portal</div>
+        <div class="tag">Cleaner applications, approvals and live jobs</div>
+      </div>
+      <a class="btn btn-outline" href="/">Back to website</a>
+    </div>
+  </header>
+
+  <main class="container portal-layout">
+    <section class="card auth-card">
+      <div class="tabs">
+        <button class="tab active" data-tab="loginTab">Login</button>
+        <button class="tab" data-tab="registerTab">Cleaner apply</button>
+      </div>
+
+      <div id="loginTab" class="tab-panel active">
+        <h2>Portal login</h2>
+        <form id="loginForm" class="stack-form">
+          <label>Email <input type="email" name="email" required /></label>
+          <label>Password <input type="password" name="password" required /></label>
+          <button class="btn btn-primary" type="submit">Login</button>
+        </form>
+        <div class="demo-box">
+          <strong>Demo accounts</strong>
+          <div>Admin: admin@londonsparkclean.co.uk / Admin123!</div>
+          <div>Cleaner: cleaner@londonsparkclean.co.uk / Cleaner123!</div>
+        </div>
+        <p id="loginMessage" class="message"></p>
+      </div>
+
+      <div id="registerTab" class="tab-panel">
+        <h2>Cleaner application</h2>
+        <form id="registerForm" class="stack-form">
+          <label>Full name <input type="text" name="name" required /></label>
+          <label>Email <input type="email" name="email" required /></label>
+          <label>Phone <input type="tel" name="phone" /></label>
+          <label>Postcode <input type="text" name="postcode" required /></label>
+          <label>Service area <input type="text" name="serviceArea" placeholder="East London" /></label>
+          <label>Years experience <input type="number" name="yearsExperience" min="0" max="40" value="1" /></label>
+          <label class="inline-check"><input type="checkbox" name="hasKit" /> I have my own cleaning kit</label>
+          <label>Password <input type="password" name="password" required /></label>
+          <button class="btn btn-primary" type="submit">Submit application</button>
+        </form>
+        <p id="registerMessage" class="message"></p>
+      </div>
+    </section>
+
+    <section id="dashboard" class="dashboard hidden">
+      <div class="dashboard-top">
+        <div>
+          <div class="eyebrow">Logged in as</div>
+          <h2 id="userName">User</h2>
+          <p id="userMeta" class="small"></p>
+        </div>
+        <button id="logoutBtn" class="btn btn-secondary">Log out</button>
+      </div>
+
+      <div id="adminPanel" class="hidden admin-stack">
+        <div class="stats-grid" id="statsGrid"></div>
+        <div class="card">
+          <div class="panel-header">
+            <h3>Cleaner approvals</h3>
+            <button id="refreshCleaners" class="btn btn-outline btn-small">Refresh</button>
+          </div>
+          <div id="cleanersList" class="jobs-list"></div>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="card">
+          <div class="panel-header">
+            <h3>Open jobs</h3>
+            <button id="refreshOpenJobs" class="btn btn-outline btn-small">Refresh</button>
+          </div>
+          <div id="openJobs" class="jobs-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="panel-header">
+            <h3>My jobs</h3>
+            <button id="refreshMyJobs" class="btn btn-outline btn-small">Refresh</button>
+          </div>
+          <div id="myJobs" class="jobs-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/portal.js"></script>
+</body>
+</html>
